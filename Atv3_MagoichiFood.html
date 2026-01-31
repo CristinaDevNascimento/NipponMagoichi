@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Nippon Magoichi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --cor-fundo: #ffffff;
+            --cor-primaria: #0a2200;
+            --cor-secundaria: #c62828;
+            --cor-acento: #ff7f7f;
+            --cor-suave: #d2ffce;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-primaria);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--cor-fundo);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--cor-secundaria);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--cor-primaria);
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        .subtitulo {
+            font-style: italic;
+            color: #777;
+        }
+
+        .categoria-titulo {
+            color: var(--cor-primaria);
+            border-bottom: 1px dashed var(--cor-secundaria);
+            padding-bottom: 5px;
+            font-size: 1.5em;
+        }
+
+        .prato {
+            margin: 20px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .prato-info {
+            flex: 3;
+        }
+
+        .prato-preco {
+            flex: 1;
+            text-align: right;
+            color: var(--cor-secundaria);
+            font-weight: bold;
+        }
+
+        .prato-nome {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .prato-descricao {
+            font-style: italic;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .destaque {
+            background-color: var(--cor-suave);
+            padding: 10px;
+            border-left: 3px solid var(--cor-primaria);
+        }
+
+        .rodape {
+            margin-top: 50px;
+            padding: 20px 0;
+            border-top: 2px solid var(--cor-secundaria);
+            text-align: center;
+            font-size: 0.9em;
+            color: var(--cor-primaria);
+            background-color: var(--cor-fundo);
+        }
+
+        .footer-info i {
+            margin-right: 6px;
+            color: var(--cor-secundaria);
+        }
+
+        .footer-social {
+            margin-top: 10px;
+        }
+
+        .footer-social a {
+            color: var(--cor-primaria);
+            margin: 0 10px;
+            font-size: 1.4em;
+            transition: color 0.3s;
+        }
+
+        .footer-social a:hover {
+            color: var(--cor-secundaria);
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>⛩️ Nippon Magoichi</h1>
+            <p class="subtitulo">Culinária oriental com toques especiais brasileiros</p>
+        </header>
+
+        <section class="categoria">
+            <h2 class="categoria-titulo">Entradas</h2>
+
+            <div class="prato">
+                <div class="prato-info">
+                    <div class="prato-nome">Cappaccio de Salmão</div>
+                    <div class="prato-descricao">Peixe cru cortado em fatias finas com molho artesanal da casa,</div>
+                </div>
+                <div class="prato-preco">R$ 34,90</div>
+            </div>
+
+            <div class="prato">
+                <div class="prato-info">
+                    <div class="prato-nome">Uramaki</div>
+                    <div class="prato-descricao">Arroz por fora e alga nori por dentro, com toques de cream cheese,
+                        pepinos e ovas de salmão</div>
+                </div>
+                <div class="prato-preco">R$ 24,90</div>
+            </div>
+
+            <div class="prato destaque">
+                <div class="prato-info">
+                    <div class="prato-nome">Cevichê Tradicional</div>
+                    <div class="prato-descricao">Peixe fresco com sucos de limões espremidos cortadas aos legumes em
+                        formato juliana</div>
+                </div>
+                <div class="prato-preco">R$ 23,90</div>
+            </div>
+        </section>
+
+        <section class="categoria">
+            <h2 class="categoria-titulo">Pratos Orientais</h2>
+
+            <div class="prato">
+                <div class="prato-info">
+                    <div class="prato-nome">Yakissoba Tradicional</div>
+                    <div class="prato-descricao">Macarrão oriental salteado com legumes crocantes, carne bovina e molho
+                        shoyu especial</div>
+                </div>
+                <div class="prato-preco">R$ 39,90</div>
+            </div>
+
+            <div class="prato">
+                <div class="prato-info">
+                    <div class="prato-nome">Frango Xadrez</div>
+                    <div class="prato-descricao">Cubos de frango salteados com pimentões, cebola, amendoim e molho
+                        agridoce</div>
+                </div>
+                <div class="prato-preco">R$ 36,00</div>
+            </div>
+
+            <div class="prato destaque">
+                <div class="prato-info">
+                    <div class="prato-nome">Curry Tailandês com Camarão</div>
+                    <div class="prato-descricao">Camarões refogados em curry vermelho tailandês com leite de coco,
+                        servido com arroz jasmine</div>
+                </div>
+                <div class="prato-preco">R$ 54,00</div>
+            </div>
+        </section>
+
+
+        <section class="categoria">
+            <h2 class="categoria-titulo">Sobremesas</h2>
+
+            <div class="prato">
+                <div class="prato-info">
+                    <div class="prato-nome">Petit Gateau</div>
+                    <div class="prato-descricao">Bolo de chocolate com núcleo derretido, acompanha sorvete de baunilha
+                    </div>
+                </div>
+                <div class="prato-preco">R$ 24,90</div>
+            </div>
+
+            <div class="prato destaque">
+                <div class="prato-info">
+                    <div class="prato-nome">Cheesecake de Frutas Vermelhas</div>
+                    <div class="prato-descricao">Torta de queijo com base de biscoito e calda de frutas vermelhas</div>
+                </div>
+                <div class="prato-preco">R$ 19,90</div>
+            </div>
+
+            <div class="prato">
+                <div class="prato-info">
+                    <div class="prato-nome">Mochi Recheado</div>
+                    <div class="prato-descricao">Tradicional doce japonês feito com arroz glutinoso, recheado com
+                        sorvete de chá verde</div>
+                </div>
+                <div class="prato-preco">R$ 18,00</div>
+            </div>
+
+            <div class="prato">
+                <div class="prato-info">
+                    <div class="prato-nome">Doce de Gergelim Preto</div>
+                    <div class="prato-descricao">Bolinho oriental com recheio quente de pasta de gergelim preto, servido
+                        levemente crocante</div>
+                </div>
+                <div class="prato-preco">R$ 16,50</div>
+            </div>
+        </section>
+
+
+<footer class="rodape">
+    <div class="footer-info">
+        <p><i class="fas fa-percent"></i> 10% de taxa de serviço • <i class="fas fa-credit-card"></i> Aceitamos todos os cartões</p>
+        <p><i class="fas fa-map-marker-alt"></i> Rua das Flores, 123 • <i class="fas fa-phone"></i> (11) 3456-7890</p>
+    </div>
+    <div class="footer-social">
+        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
